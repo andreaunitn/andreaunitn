@@ -1,7 +1,7 @@
 # Hi there, I'm Andrea! 👋
 
 ### 👨‍💻 PhD Student in Computer Science @ Sapienza University of Rome
-I am a **PhD student in Computer Science** at **Sapienza University of Rome** 🇮🇹, where I specialize in **Computer Vision**, **Multimedia Forensics**, and **Deep Learning**. I am passionate about uncovering digital traces and developing semantic-aware AI solutions.
+I am a **PhD student in Computer Science** at **Sapienza University of Rome**, where I specialize in **Deep Learning** and in particular **Computer Vision**. I am passionate about developing new methodologies to advance the state-of-the-art.
 
 ---
 
@@ -26,7 +26,6 @@ I am a **PhD student in Computer Science** at **Sapienza University of Rome** �
 | **[VAE](https://github.com/andreaunitn/VAE)** | 🎨 Generative image modeling with VAE, VQ-VAE, and autoregressive priors (PixelCNN, Transformer). | `PyTorch` `Generative Models` |
 | **[BinaryConnect](https://github.com/andreaunitn/BinaryConnect)** | ⚙️ PyTorch port of BinaryConnect: training deep networks with binary weights during propagation. | `PyTorch` `Efficient DL` |
 | **[Person-ReID](https://github.com/andreaunitn/Person-ReID)** | 👥 Siamese ResNet-50 for person re-identification on Market-1501 and DukeMTMC-reID (94.8% rank-1, 84.0% mAP). | `PyTorch` `Metric Learning` |
-<!--- | **[SamSR](https://github.com/andreaunitn/SamSR)** | 🖼️ Exploring Semantic-Aware Super-Resolution utilizing SAM 2 Priors. | `PyTorch` `Deep Learning` | -->
 
 ---
 

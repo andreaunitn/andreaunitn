@@ -34,7 +34,7 @@ I am a **PhD student in Computer Science** at **Sapienza University of Rome**, w
 <a href="https://www.linkedin.com/in/andrea-tomasoni00/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://scholar.google.com/citations?user=-frGrRcAAAAJ&hl=it">
+<a href="https://scholar.google.com/citations?hl=it&user=fzGrRcEAAAAJ">
   <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white" />
 </a>
 <a href="mailto:andrea.tomasoni2000@gmail.com">
